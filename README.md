@@ -40,6 +40,8 @@ Open a pull request to add more.
 - https://github.com/bloomberg/amqpprox - An AMQP 0.9.1 proxy server, designed for use in front of an AMQP 0.9.1 compliant message queue broker such as RabbitMQ. Can redirect vhosts to different servers.
 - https://github.com/cloudamqp/amqproxy - An intelligent AMQP proxy with connection and channel pooling/reusing.
 - https://github.com/cloudamqp/amqpcat - AMQPCat, "netcat for AMQP". CLI tool to publish to and consume from AMQP servers.
+- https://github.com/sudoitir/rahdar - Operations console for Apache Kafka, RabbitMQ and ActiveMQ Artemis clusters, with consumer lag shown as an estimate, previews before destructive actions and an approval gate for people and AI assistants.
+- https://github.com/sudoitir/openbroker - Framework-free Java API with JDBC-style drivers to inspect and operate Apache Kafka, RabbitMQ and ActiveMQ Artemis, each proven by a conformance kit against a real broker.
 
 ## Other
 
